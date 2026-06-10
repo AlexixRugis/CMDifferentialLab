@@ -63,7 +63,7 @@ T rk4_adaptive(T v_prev, double x, double h, double eps, T(*f)(double, T), int& 
 			loc_err = abs(S * LECOEF);
 			h_out = h;
 
-			return v_one;
+			return v_full;
 		}
 	}
 }
